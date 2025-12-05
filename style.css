@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+html {
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    font-family: 'Rubik', sans-serif;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #666, #323232);
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.question {
+    font-size: 100px;
+    margin-bottom: 40px;
+    color: #fff;
+}
+
+.answer-row {
+    display: flex;
+    box-sizing: border-box;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+.answer {
+    background: linear-gradient(to right, #999, #fff);
+    display: flex;
+    width: 70px;
+    height: 70px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 10px;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.answer:hover { scale: 1.15; }
+
+.main { display: none; }
+
+.start-btn {
+    background: linear-gradient(to right, #999, #fff);
+    border: 3px solid black;
+    border-radius: 15px;
+    font-size: 35px;
+    padding: 40px 80px;
+    cursor: pointer;
+}
+
+.start-btn:hover { scale: 1.25; }
+
+.monobank-logo {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    font-size: 32px;
+    font-weight: 450;
+    z-index: 20;
+    color: #fff;
+}
+
+.cat-logo {
+    width: 300px;
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform:translateY(0); }
+    50% { transform:translateY(-12px); }
+    100% { transform:translateY(0); }
+}
+
+.container-h3 {
+    color: #fff;
+    font-size: 40px;
+    font-weight: 200;
+}
